@@ -2,7 +2,7 @@ name: Daily Campaign Trigger
 
 on:
   schedule:
-    - cron: "1 10 * * *"   # TEST: 10:01 UTC = 12:01 Italian time
+    - cron: "35 10 * * *"   # TEST: 10:35 UTC = 12:35 Italian time (CEST)
   workflow_dispatch:
 
 jobs:
